@@ -1,0 +1,13 @@
+{
+  "name": "pi-clear-chat",
+  "version": "1.0.0",
+  "description": "Adds a /clear command to Pi that deletes the current chat and starts a new one.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/clear.ts"]
+  }
+}
